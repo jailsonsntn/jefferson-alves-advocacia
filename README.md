@@ -3,7 +3,7 @@
 Landing page de conversão para o escritório do advogado Jefferson Alves, em Marília e região.
 Identidade em preto e dourado, foco em geração de contato pelo WhatsApp.
 
-**No ar:** https://jefferson-alves-advocacia-asp8qq-preview.freebuff.site
+**No ar:** https://jeffersonalves.jotarmarketing.com.br/
 
 ## Estrutura
 
